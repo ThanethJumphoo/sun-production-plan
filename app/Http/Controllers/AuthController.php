@@ -53,7 +53,7 @@ class AuthController extends Controller
             'email' => $request->email,
             'password' => Hash::make($request->password),
         ]);
-        
+
         $user->user_level_id = $request->user_level_id;
         $user->save();
 
